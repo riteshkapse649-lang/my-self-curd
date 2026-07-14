@@ -14,7 +14,7 @@ app.use(cors())
 app.get("/", (req,res)=>{
 res.send("home")
 })
-app.use("/api/mySelf",mySelfRoute)
+app.use("/api/myself",mySelfRoute)
 
 app.listen(process.env.PORT || 5000)
 
